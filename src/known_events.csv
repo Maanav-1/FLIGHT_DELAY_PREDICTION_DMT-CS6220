@@ -1,0 +1,13 @@
+event,start,end,airports,type,source
+Winter Storm Elliott + Southwest Airlines meltdown,2022-12-21,2022-12-29,DEN DAL MDW BWI LAS PHX HOU OAK BNA ORD CLE,weather / airline operational,https://en.wikipedia.org/wiki/2022_Southwest_Airlines_scheduling_crisis ; https://en.wikipedia.org/wiki/December_2022_North_American_winter_storm
+FAA NOTAM system outage,2023-01-11,2023-01-11,NATIONWIDE,ATC / IT,https://www.npr.org/2023/01/12/1148480971/faa-notam-outage-ground-stop
+CrowdStrike IT outage and Delta recovery,2024-07-19,2024-07-24,ATL DTW MSP SLC JFK LGA BOS SEA LAX,IT outage / airline operational,https://news.delta.com/tags/july-2024-operation
+Hurricane Ian,2022-09-27,2022-09-30,RSW TPA MCO,weather,https://dallasnews.com/business/airlines/2022/09/28/hurricane-ian-closes-florida-airports-causes-thousands-of-flight-cancellations
+Hurricane Idalia,2023-08-29,2023-08-31,TPA,weather,https://www.nbcnews.com/news/us-news/hurricane-idalia-travel-impact-flight-delays-cancellations-florida-rcna102561
+Hurricane Helene,2024-09-25,2024-09-27,TPA ATL,weather,https://cbsnews.com/miami/news/hurricane-helene-florida-airport-closures-flight-cancellations-delays
+Hurricane Milton,2024-10-08,2024-10-10,TPA MCO RSW MIA,weather,https://abc7.com/travel/hurricane-milton-travel-impacts-airport-closures-and-more/15402146/
+Newark radar and communications outages,2025-04-28,2025-05-05,EWR,ATC / equipment,https://keyt.com/news/national-world/cnn-national/2025/05/05/inside-the-multi-day-meltdown-at-newark-airport/
+January 2024 Midwest and Northeast winter storms,2024-01-12,2024-01-16,ORD MDW DEN DFW,weather,https://skift.com/2024/01/12/flight-cancellations-climb-amid-severe-winter-weather
+Gulf Coast snowstorm,2025-01-21,2025-01-21,IAH HOU MSY,weather,https://fortune.com/2025/01/21/houston-airports-suspend-flights-texas-south-rare-winter-storm/
+Winter Storm Fern,2026-01-24,2026-01-26,DFW CLT ATL,weather,https://fortune.com/2026/01/25/flight-cancelations-winter-storm-us-airports-american-airlines-delta-united-southwest-jetblue/
+FAA flight reductions during government shutdown,2025-11-07,2025-11-16,NATIONWIDE,government,https://www.faa.gov/newsroom/dot-faa-announce-temporary-10-reduction-flights-40-airports

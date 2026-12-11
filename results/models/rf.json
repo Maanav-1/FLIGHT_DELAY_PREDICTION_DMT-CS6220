@@ -1,0 +1,91 @@
+{
+  "train_eval": {
+    "n": 1000000,
+    "late_share": 0.209088,
+    "roc_auc": 0.8540752091232585,
+    "pr_auc": 0.6770529092492142,
+    "brier": 0.11262573432291205,
+    "log_loss": 0.36700882036146787,
+    "threshold": 0.27653816422421706,
+    "precision": 0.5736015809650401,
+    "recall": 0.6232973676155494,
+    "f1": 0.5974177785010463,
+    "accuracy": 0.824357
+  },
+  "train_holdout": {
+    "n": 990207,
+    "late_share": 0.1920042980912072,
+    "roc_auc": 0.8082767914638201,
+    "pr_auc": 0.6112781915137806,
+    "brier": 0.11324633596480338,
+    "log_loss": 0.37446794709609466,
+    "threshold": 0.27653816422421706,
+    "precision": 0.5281178587056936,
+    "recall": 0.5713008352443668,
+    "f1": 0.5488612763205102,
+    "accuracy": 0.8196760879290895
+  },
+  "val": {
+    "n": 6879484,
+    "late_share": 0.2230745794306666,
+    "roc_auc": 0.8093781678092998,
+    "pr_auc": 0.641519996009081,
+    "brier": 0.12535795069649625,
+    "log_loss": 0.4050928360154374,
+    "threshold": 0.27653816422421706,
+    "precision": 0.5574387691974002,
+    "recall": 0.5894901598943855,
+    "f1": 0.5730166200371558,
+    "accuracy": 0.8040251274659553
+  },
+  "threshold_from_val": 0.27653816422421706,
+  "search": [
+    {
+      "max_depth": 12,
+      "min_samples_leaf": 100,
+      "val_roc_auc": 0.798462851014587
+    },
+    {
+      "max_depth": 20,
+      "min_samples_leaf": 100,
+      "val_roc_auc": 0.8038570400583981
+    },
+    {
+      "max_depth": null,
+      "min_samples_leaf": 200,
+      "val_roc_auc": 0.8011477781881996
+    },
+    {
+      "max_depth": null,
+      "min_samples_leaf": 50,
+      "val_roc_auc": 0.8057999620209929
+    }
+  ],
+  "best": {
+    "max_depth": null,
+    "min_samples_leaf": 50
+  },
+  "train_rows": 3000000,
+  "impurity_importance_top20": {
+    "prev_dep_delay_known": 0.20652,
+    "prev_status": 0.13793,
+    "turnaround_sched_min": 0.10196,
+    "rt_airline_dep_delay_mean": 0.04694,
+    "rt_origin_dep_delay_mean": 0.03939,
+    "hist_flightno_rate90": 0.03814,
+    "rt_dest_arr_delay_mean": 0.026,
+    "rt_network_dep_delay_mean": 0.0207,
+    "dep_minute_of_day": 0.0176,
+    "hist_route_rate7": 0.01747,
+    "prev_arr_delay_known": 0.01394,
+    "dep_hour": 0.01359,
+    "hist_airline_origin_rate90": 0.01314,
+    "rt_origin_cancel_mean": 0.01285,
+    "hist_route_rate90": 0.01258,
+    "rt_airline_cancel_mean": 0.01145,
+    "arr_hour": 0.01099,
+    "hist_airline_rate7": 0.01093,
+    "leg_of_day": 0.01063,
+    "hist_origin_rate7": 0.00821
+  }
+}

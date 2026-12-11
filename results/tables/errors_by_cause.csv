@@ -1,0 +1,6 @@
+main_cause,all late flights,caught (p >= threshold),confident misses (p < 0.15)
+CarrierDelay,0.3013,0.2225,0.4864
+LateAircraftDelay,0.4026,0.5595,0.0953
+NASDelay,0.255,0.1785,0.3762
+SecurityDelay,0.002,0.0013,0.0036
+WeatherDelay,0.0391,0.0382,0.0385

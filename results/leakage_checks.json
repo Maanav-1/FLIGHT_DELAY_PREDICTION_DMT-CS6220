@@ -1,0 +1,13 @@
+{
+  "previous_flight_status_departed_without_known_delay": 0,
+  "weather_reports_ending_after_t0_origin": 0,
+  "weather_reports_ending_after_t0_dest": 0,
+  "realtime_recount_mismatches": 0,
+  "realtime_recount_sample": 2000,
+  "airports_with_time_zone_fallback": [
+    [
+      "DJT",
+      "America/New_York"
+    ]
+  ]
+}

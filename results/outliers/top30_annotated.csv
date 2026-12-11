@@ -1,0 +1,31 @@
+rank,date,airport,n_sched,n_cancel,late_share,late_share_med,cancel_rate,cancel_rate_med,mean_arr_delay,mean_arr_delay_med,z_late_share,z_cancel_rate,z_mean_arr_delay,score,driver,top_cancel_airline,top_airline_cancels,top_airline_cancel_share,weather_covered,thunder_h,snow_h,freezing_h,min_vis_mi,max_gust_kt,precip_in,n_other_flagged_same_day,known_event,explanation,is_event,is_weather,is_single_airline,is_network_wide
+1,2022-10-18,RSW,58,22.0,0.694,0.111,0.379,0.0,384.8,-4.0,9.36,18.97,53.83,53.83,mean_arr_delay,B6,5,0.227,True,0.0,0.0,0.0,10.0,18.0,0.01,0,,unexplained,False,False,False,False
+2,2024-10-10,TPA,215,215.0,,0.126,1.0,0.0,,-0.6,,50.0,,50.0,cancel_rate,WN,65,0.302,True,0.0,1.0,0.0,6.0,62.0,0.5,8,Hurricane Milton,known event,True,True,False,False
+3,2024-09-26,TPA,198,198.0,,0.145,1.0,0.0,,1.2,,50.0,,50.0,cancel_rate,WN,56,0.283,True,1.0,0.0,0.0,1.75,57.0,1.7,3,Hurricane Helene,known event,True,True,False,False
+4,2022-02-03,DAL,184,184.0,,0.148,1.0,0.0,,-0.7,,50.0,,50.0,cancel_rate,WN,176,0.957,True,0.0,12.0,12.0,1.0,27.0,0.601,31,,weather,False,True,True,True
+5,2022-09-29,TPA,181,181.0,,0.145,1.0,0.0,,1.2,,50.0,,50.0,cancel_rate,WN,60,0.331,True,0.0,0.0,0.0,,,0.0,6,Hurricane Ian,known event,True,False,False,False
+6,2024-10-09,TPA,176,176.0,,0.126,1.0,0.0,,-0.6,,50.0,,50.0,cancel_rate,WN,54,0.307,True,0.0,0.0,0.0,1.0,81.0,11.23,8,Hurricane Milton,known event,True,True,False,False
+7,2022-09-28,TPA,172,172.0,,0.145,1.0,0.0,,1.2,,50.0,,50.0,cancel_rate,WN,56,0.326,True,0.0,0.0,0.0,0.5,59.0,2.12,7,Hurricane Ian,known event,True,True,False,False
+8,2024-10-10,RSW,85,85.0,,0.111,1.0,0.0,,-4.0,,50.0,,50.0,cancel_rate,WN,22,0.259,True,0.0,0.0,0.0,10.0,,0.05,8,Hurricane Milton,known event,True,False,False,False
+9,2022-09-29,JAX,81,81.0,,0.143,1.0,0.0,,0.5,,50.0,,50.0,cancel_rate,AA,14,0.173,False,,,,,,,6,,unexplained,False,False,False,False
+10,2022-10-01,RSW,77,77.0,,0.111,1.0,0.0,,-4.0,,50.0,,50.0,cancel_rate,WN,24,0.312,False,,,,,,,3,,unexplained,False,False,False,False
+11,2022-10-02,RSW,77,77.0,,0.111,1.0,0.0,,-4.0,,50.0,,50.0,cancel_rate,WN,19,0.247,False,,,,,,,0,,unexplained,False,False,False,False
+12,2024-10-09,RSW,69,69.0,,0.111,1.0,0.0,,-4.0,,50.0,,50.0,cancel_rate,DL,18,0.261,True,3.0,3.0,0.0,4.0,54.0,1.31,8,Hurricane Milton,known event,True,True,False,False
+13,2022-09-30,CHS,66,66.0,,0.136,1.0,0.0,,0.6,,50.0,,50.0,cancel_rate,AA,14,0.212,False,,,,,,,10,,network-wide,False,False,False,True
+14,2022-09-30,RSW,66,66.0,,0.145,1.0,0.0,,-0.4,,50.0,,50.0,cancel_rate,DL,16,0.242,False,,,,,,,10,Hurricane Ian,known event,True,False,False,True
+15,2022-10-03,RSW,66,66.0,,0.111,1.0,0.0,,-4.0,,50.0,,50.0,cancel_rate,DL,16,0.242,True,0.0,0.0,0.0,10.0,,0.0,0,,unexplained,False,False,False,False
+16,2022-09-29,RSW,65,65.0,,0.145,1.0,0.0,,-0.4,,50.0,,50.0,cancel_rate,DL,16,0.246,False,,,,,,,6,Hurricane Ian,known event,True,False,False,False
+17,2022-10-04,RSW,65,65.0,,0.111,1.0,0.0,,-4.0,,50.0,,50.0,cancel_rate,DL,15,0.231,True,0.0,0.0,0.0,10.0,,0.0,0,,unexplained,False,False,False,False
+18,2022-09-18,SJU,64,64.0,,0.187,1.0,0.0,,4.1,,50.0,,50.0,cancel_rate,B6,20,0.312,True,0.0,0.0,0.0,2.0,48.0,0.0,0,,weather,False,True,False,False
+19,2022-09-28,RSW,63,63.0,,0.145,1.0,0.0,,-0.4,,50.0,,50.0,cancel_rate,DL,16,0.254,True,4.0,0.0,0.0,1.0,87.0,3.21,7,Hurricane Ian,known event,True,True,False,False
+20,2022-09-30,MYR,55,55.0,,0.104,1.0,0.0,,-4.6,,50.0,,50.0,cancel_rate,NK,24,0.436,False,,,,,,,10,,network-wide,False,False,False,True
+21,2022-01-29,BDL,51,51.0,,0.18,1.0,0.0,,3.6,,50.0,,50.0,cancel_rate,WN,10,0.196,False,,,,,,,21,,network-wide,False,False,False,True
+22,2022-12-26,BUF,51,51.0,,0.222,1.0,0.0,,7.5,,50.0,,50.0,cancel_rate,WN,13,0.255,False,,,,,,,43,,network-wide,False,False,False,True
+23,2025-01-22,CHS,50,50.0,,0.155,1.0,0.0,,0.5,,50.0,,50.0,cancel_rate,AA,9,0.18,False,,,,,,,5,,unexplained,False,False,False,False
+24,2022-12-27,BUF,49,49.0,,0.222,1.0,0.0,,7.5,,50.0,,50.0,cancel_rate,WN,13,0.265,False,,,,,,,36,,network-wide,False,False,False,True
+25,2024-10-10,SRQ,49,49.0,,0.122,1.0,0.0,,-2.5,,50.0,,50.0,cancel_rate,G4,14,0.286,False,,,,,,,8,,unexplained,False,False,False,False
+26,2026-01-24,MEM,47,47.0,,0.172,1.0,0.0,,0.7,,50.0,,50.0,cancel_rate,AA,10,0.213,False,,,,,,,12,,network-wide,False,False,False,True
+27,2024-10-13,SRQ,47,47.0,,0.122,1.0,0.0,,-2.5,,50.0,,50.0,cancel_rate,G4,14,0.298,False,,,,,,,0,,unexplained,False,False,False,False
+28,2024-09-29,AVL,45,45.0,,0.206,1.0,0.0,,6.8,,50.0,,50.0,cancel_rate,G4,12,0.267,False,,,,,,,0,,unexplained,False,False,False,False
+29,2025-01-23,SAV,45,45.0,,0.147,1.0,0.0,,-0.4,,50.0,,50.0,cancel_rate,OH,10,0.222,False,,,,,,,3,,unexplained,False,False,False,False
+30,2026-01-24,OKC,44,44.0,,0.135,1.0,0.0,,-1.3,,50.0,,50.0,cancel_rate,OO,15,0.341,False,,,,,,,12,,network-wide,False,False,False,True

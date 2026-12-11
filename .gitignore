@@ -1,0 +1,27 @@
+# Data (several GB; re-downloaded by the scripts in src/)
+data/
+*.zip
+*.part
+*.parquet
+
+# Python environments and caches
+.venv/
+env/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Cluster job logs and scratch
+logs/
+tmp/
+
+# Local-only material: course handouts, proposal, report/notebook build helpers
+Project-*.pdf
+proposal/
+dev/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

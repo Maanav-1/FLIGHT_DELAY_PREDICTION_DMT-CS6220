@@ -1,0 +1,11 @@
+kind,features,groups,n_features,rounds,val_roc_auc,test_roc_auc,test_pr_auc
+cumulative,schedule,schedule,17,165,0.6649865441941423,0.6748013566862368,0.379208397346716
+cumulative,+ history,schedule+history,33,61,0.6859607771826683,0.6982754053751241,0.4118118890168808
+cumulative,+ incoming aircraft,schedule+history+aircraft,38,141,0.7926916057929526,0.8014930931661416,0.6524429675051463
+cumulative,+ real-time airport/airline delays,schedule+history+aircraft+realtime,49,387,0.8126213535450262,0.8158091021122907,0.6731696406787743
+cumulative,+ weather,schedule+history+aircraft+realtime+weather,89,499,0.8243269101164667,0.8249155057489754,0.683422761945424
+leave one out,all except schedule,history+aircraft+realtime+weather,72,355,0.8188911085063004,0.8200417810540837,0.6769691502797615
+leave one out,all except history,schedule+aircraft+realtime+weather,73,522,0.8198883525006271,0.8184960733530072,0.6765966508829476
+leave one out,all except aircraft,schedule+history+realtime+weather,84,324,0.7463967255329097,0.7473895153465139,0.5077884630394054
+leave one out,all except realtime,schedule+history+aircraft+weather,78,320,0.8164139534976017,0.8185445279726914,0.6729481084835685
+leave one out,all except weather,schedule+history+aircraft+realtime,49,387,0.8126213535450262,0.8158091021122907,0.6731696406787743

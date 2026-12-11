@@ -1,0 +1,44 @@
+{
+  "train_eval": {
+    "n": 1000000,
+    "late_share": 0.209348,
+    "roc_auc": 0.5,
+    "pr_auc": 0.209348,
+    "brier": 0.165521536220465,
+    "log_loss": 0.5130919038571634,
+    "threshold": 2.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "accuracy": 0.790652
+  },
+  "train_holdout": {
+    "n": 990207,
+    "late_share": 0.1920042980912072,
+    "roc_auc": 0.5,
+    "pr_auc": 0.1920042980912072,
+    "brier": 0.15542749072696413,
+    "log_loss": 0.49000803270250404,
+    "threshold": 2.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "accuracy": 0.8079957019087928
+  },
+  "val": {
+    "n": 6879484,
+    "late_share": 0.2230745794306666,
+    "roc_auc": 0.5,
+    "pr_auc": 0.2230745794306666,
+    "brier": 0.173510414141219,
+    "log_loss": 0.5313615093103721,
+    "threshold": 2.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "accuracy": 0.7769254205693334
+  },
+  "threshold_from_val": 2.0,
+  "description": "always predict 'on time' (score = training late share, never above threshold)",
+  "train_late_share": 0.20899968338410702
+}

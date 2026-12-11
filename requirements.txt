@@ -1,0 +1,12 @@
+# Python 3.11. Versions used for the results in this repository.
+pandas==2.3.3
+pyarrow==25.0.1
+numpy==2.2.6
+duckdb==1.5.6
+scikit-learn==1.7.2
+lightgbm==4.7.0
+matplotlib==3.10.9
+requests==2.34.2
+airportsdata==20260905
+holidays
+jupyter

@@ -1,0 +1,305 @@
+{
+  "n_airport_days": 165266,
+  "n_airports": 114,
+  "date_range": [
+    "2022-01-01",
+    "2026-08-31"
+  ],
+  "min_sched": 30,
+  "min_completed_for_late_and_delay": 10,
+  "min_baseline_days": 20,
+  "z_floors": {
+    "late_share": 0.02,
+    "cancel_rate": 0.02,
+    "mean_arr_delay": 3.0
+  },
+  "n_days_with_missing_late_delay_z": 114,
+  "cancel_floor_binding_share": 0.927,
+  "top_share": 0.01,
+  "n_flagged": 1653,
+  "score_threshold": 10.904,
+  "flagged_driver_counts": {
+    "cancel_rate": 1476,
+    "mean_arr_delay": 170,
+    "late_share": 7
+  },
+  "event_recall_top1pct": 0.223,
+  "event_lift": 22.3,
+  "event_airport_days_available": 556,
+  "event_recall_excl_shutdown": 0.4453,
+  "event_lift_excl_shutdown": 44.53,
+  "events_total": 12,
+  "event_detection_criterion": "detected_beyond_chance = one-sided binomial p (hits >= observed | 1% base rate) < 0.01 AND share of event airport-days in the top 1% > matched-control share (same airports, same month-day range, other years 2022-2026 with data). any_hit (>= 1 airport-day in the top 1%) is kept for reference but is inflated by chance for events with many airport-days.",
+  "events_detected_beyond_chance": 10,
+  "detected_beyond_chance_events": [
+    "Winter Storm Elliott + Southwest Airlines meltdown",
+    "CrowdStrike IT outage and Delta recovery",
+    "Hurricane Ian",
+    "Hurricane Idalia",
+    "Hurricane Helene",
+    "Hurricane Milton",
+    "January 2024 Midwest and Northeast winter storms",
+    "Gulf Coast snowstorm",
+    "Winter Storm Fern",
+    "FAA flight reductions during government shutdown"
+  ],
+  "not_detected_beyond_chance_events": [
+    "FAA NOTAM system outage",
+    "Newark radar and communications outages"
+  ],
+  "events_any_hit": 11,
+  "any_hit_events": [
+    "Winter Storm Elliott + Southwest Airlines meltdown",
+    "CrowdStrike IT outage and Delta recovery",
+    "Hurricane Ian",
+    "Hurricane Idalia",
+    "Hurricane Helene",
+    "Hurricane Milton",
+    "Newark radar and communications outages",
+    "January 2024 Midwest and Northeast winter storms",
+    "Gulf Coast snowstorm",
+    "Winter Storm Fern",
+    "FAA flight reductions during government shutdown"
+  ],
+  "nationwide_airports": [
+    "ATL",
+    "DEN",
+    "DFW",
+    "ORD",
+    "CLT",
+    "LAX",
+    "PHX",
+    "LAS",
+    "SEA",
+    "MCO",
+    "LGA",
+    "BOS",
+    "DCA",
+    "SFO",
+    "EWR",
+    "DTW",
+    "JFK",
+    "MSP",
+    "IAH",
+    "SLC",
+    "MIA",
+    "BNA",
+    "PHL",
+    "BWI",
+    "SAN",
+    "FLL",
+    "AUS",
+    "MDW",
+    "TPA",
+    "DAL"
+  ],
+  "method_status": {
+    "primary": "pre-specified in the proposal: max of robust z (per airport x calendar month, MAD floors 0.02 / 0.02 / 3 min); all tables and figures other than the balanced columns use it",
+    "balanced": "sensitivity variant added after a design review (cancellation floor binds on most airport-days, so the primary score is in practice a cancellation detector); NOT tuned on the known events"
+  },
+  "balanced_variant": {
+    "definition": "each robust z divided by that feature's 99th percentile over all airport-days; score_bal = max of the three rescaled z; flag top 1%",
+    "z_p99": {
+      "z_late_share": 4.545,
+      "z_cancel_rate": 10.221,
+      "z_mean_arr_delay": 6.041
+    },
+    "score_threshold": 1.3738,
+    "flagged_driver_counts": {
+      "cancel_rate": 889,
+      "mean_arr_delay": 495,
+      "late_share": 269
+    },
+    "overlap_with_primary_top1pct": 1205,
+    "overlap_share": 0.729,
+    "jaccard_with_primary": 0.5735,
+    "spearman_with_primary": 0.9858,
+    "event_recall_top1pct": 0.223,
+    "event_lift": 22.3,
+    "event_recall_excl_shutdown": 0.4023,
+    "event_lift_excl_shutdown": 40.23,
+    "events_detected_beyond_chance": 11,
+    "detected_beyond_chance_events": [
+      "Winter Storm Elliott + Southwest Airlines meltdown",
+      "FAA NOTAM system outage",
+      "CrowdStrike IT outage and Delta recovery",
+      "Hurricane Ian",
+      "Hurricane Idalia",
+      "Hurricane Helene",
+      "Hurricane Milton",
+      "January 2024 Midwest and Northeast winter storms",
+      "Gulf Coast snowstorm",
+      "Winter Storm Fern",
+      "FAA flight reductions during government shutdown"
+    ],
+    "events_any_hit": 11
+  },
+  "iforest": {
+    "n_estimators": 300,
+    "random_state": 6220,
+    "top1pct_overlap": 999,
+    "top1pct_overlap_share": 0.6044,
+    "jaccard": 0.433,
+    "spearman": 0.6094,
+    "iforest_top1pct_with_all_z_below_0": 0
+  },
+  "top30_explanations": {
+    "unexplained": 11,
+    "known event": 10,
+    "network-wide": 7,
+    "weather": 2
+  },
+  "top30_share_explained": 0.633,
+  "all_flagged_explanations": {
+    "weather": 548,
+    "unexplained": 384,
+    "network-wide": 349,
+    "single-airline": 248,
+    "known event": 124
+  },
+  "all_flagged_share_explained": 0.768,
+  "all_flagged_weather_covered_share": 0.544,
+  "explanation_rules": {
+    "weather": ">= 2 h thunder/snow/freezing, or min visibility < 1.0 mi, or max gust >= 40.0 kt (50 covered airports, local day)",
+    "single_airline": ">= 60% of cancellations from one airline and >= 10 cancellations",
+    "network_wide": ">= 10 airports flagged that date",
+    "priority": "known event > weather > single-airline > network-wide > unexplained"
+  },
+  "sanity_DEN_2022_12_20_30": [
+    {
+      "date": "2022-12-20",
+      "score": 1.43,
+      "top_pct": 25.454,
+      "flagged": false,
+      "driver": "mean_arr_delay"
+    },
+    {
+      "date": "2022-12-21",
+      "score": 8.31,
+      "top_pct": 1.617,
+      "flagged": false,
+      "driver": "cancel_rate"
+    },
+    {
+      "date": "2022-12-22",
+      "score": 21.93,
+      "top_pct": 0.257,
+      "flagged": true,
+      "driver": "cancel_rate"
+    },
+    {
+      "date": "2022-12-23",
+      "score": 16.38,
+      "top_pct": 0.451,
+      "flagged": true,
+      "driver": "cancel_rate"
+    },
+    {
+      "date": "2022-12-24",
+      "score": 10.46,
+      "top_pct": 1.062,
+      "flagged": false,
+      "driver": "cancel_rate"
+    },
+    {
+      "date": "2022-12-25",
+      "score": 12.63,
+      "top_pct": 0.771,
+      "flagged": true,
+      "driver": "cancel_rate"
+    },
+    {
+      "date": "2022-12-26",
+      "score": 14.85,
+      "top_pct": 0.561,
+      "flagged": true,
+      "driver": "cancel_rate"
+    },
+    {
+      "date": "2022-12-27",
+      "score": 11.69,
+      "top_pct": 0.881,
+      "flagged": true,
+      "driver": "cancel_rate"
+    },
+    {
+      "date": "2022-12-28",
+      "score": 12.59,
+      "top_pct": 0.775,
+      "flagged": true,
+      "driver": "cancel_rate"
+    },
+    {
+      "date": "2022-12-29",
+      "score": 8.75,
+      "top_pct": 1.469,
+      "flagged": false,
+      "driver": "cancel_rate"
+    },
+    {
+      "date": "2022-12-30",
+      "score": 1.29,
+      "top_pct": 28.034,
+      "flagged": false,
+      "driver": "mean_arr_delay"
+    }
+  ],
+  "sanity_ATL_2024_07_18_25": [
+    {
+      "date": "2024-07-18",
+      "score": 3.05,
+      "top_pct": 9.426,
+      "flagged": false,
+      "driver": "mean_arr_delay"
+    },
+    {
+      "date": "2024-07-19",
+      "score": 23.44,
+      "top_pct": 0.232,
+      "flagged": true,
+      "driver": "cancel_rate"
+    },
+    {
+      "date": "2024-07-20",
+      "score": 18.64,
+      "top_pct": 0.356,
+      "flagged": true,
+      "driver": "cancel_rate"
+    },
+    {
+      "date": "2024-07-21",
+      "score": 18.81,
+      "top_pct": 0.35,
+      "flagged": true,
+      "driver": "cancel_rate"
+    },
+    {
+      "date": "2024-07-22",
+      "score": 11.83,
+      "top_pct": 0.857,
+      "flagged": true,
+      "driver": "cancel_rate"
+    },
+    {
+      "date": "2024-07-23",
+      "score": 5.18,
+      "top_pct": 3.751,
+      "flagged": false,
+      "driver": "cancel_rate"
+    },
+    {
+      "date": "2024-07-24",
+      "score": 1.44,
+      "top_pct": 25.072,
+      "flagged": false,
+      "driver": "late_share"
+    },
+    {
+      "date": "2024-07-25",
+      "score": -0.17,
+      "top_pct": 92.392,
+      "flagged": false,
+      "driver": "late_share"
+    }
+  ]
+}
