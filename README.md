@@ -43,7 +43,10 @@ slurm/       job scripts for the Northeastern Explorer cluster
 results/     outputs: metrics (JSON), tables (CSV), figures (PNG)
 ```
 
-Start with the report, then [`notebooks/02_results.ipynb`](notebooks/02_results.ipynb) (all tables and figures) and [`notebooks/01_data_overview.ipynb`](notebooks/01_data_overview.ipynb) (the raw data).
+**Reading order:**
+1. [`report/CS6220_Final_Report.pdf`](report/CS6220_Final_Report.pdf): the full write-up
+2. [`notebooks/01_data_overview.ipynb`](notebooks/01_data_overview.ipynb): the raw data, explored before modelling
+3. [`notebooks/02_results.ipynb`](notebooks/02_results.ipynb): every result table and figure
 
 | Step | File |
 |---|---|
